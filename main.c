@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <conio.h>
 #include <string.h>
+#include <windows.h>
 
 typedef struct Exchange{
     double holding;
@@ -42,6 +43,7 @@ INIT :
                 _getch();
             case 'R':
             case 'r':
+                system("cls");
                 goto INIT;
                 break;
             case 'A':
